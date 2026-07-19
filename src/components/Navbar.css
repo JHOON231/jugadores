@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 1.2rem 2rem;
+  border-bottom: 2px solid #d4af37;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.navbar-counter {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #aaaaaa;
+}
+
+.counter-badge {
+  background: linear-gradient(135deg, #d4af37, #aa8422);
+  color: #121212;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 700;
+  margin-left: 0.6rem;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+}
